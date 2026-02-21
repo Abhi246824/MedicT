@@ -1,5 +1,0 @@
-streamlit==1.25.0
-scikit-learn
-numpy 
-pandas
-streamlit-option-menu
